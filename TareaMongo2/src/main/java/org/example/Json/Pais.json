@@ -1,12 +1,11 @@
 [
   {
-    "id": "!",
-    "nome": "Lituania",
-    "organizacion": "Dictadura",
+    "id": "XD",
+    "nome": "Zimbabué",
+    "organizacion": "Dictadura Democratica de Zimbabué",
     "partidos": [
-      "FTP","Pepe"
-
+      "FTP","Pepeiros"
     ],
-    "id_presidente": "!"
+    "id_presidente": "XD"
   }
 ]

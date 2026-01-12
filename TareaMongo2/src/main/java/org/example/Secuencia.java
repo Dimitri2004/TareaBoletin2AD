@@ -30,16 +30,16 @@ public class Secuencia {
 
         System.out.println("Modificando datos...");
         System.out.println("Modificando pais...");
-        Pais pais = paisService.buscarPais("!");
+        Pais pais = paisService.buscarPais("XD");
         ArrayList<String> partidos = pais.getPartidos();
-        partidos.add("Creacionistas");
+        partidos.add("Alonsionastes");
         pais.setPartidos(partidos);
         paisService.crearActualizarPais(pais);
         System.out.println("Modificado pais");
 
         System.out.println("Modificando presidente...");
-        Presidente presidente = presidenteService.buscarPresidente("!");
-        presidente.setNome("Juan");
+        Presidente presidente = presidenteService.buscarPresidente("XD");
+        presidente.setNome("Luisinho");
         presidenteService.crearActualizarPresidente(presidente);
         System.out.println("modificado presidente");
 
